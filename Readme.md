@@ -207,4 +207,6 @@ The hospital should treat the exposed backup and authentication bypass as urgent
 13. Reference
 Networkwalks, “Mediroza General Hospital – Pentest Project Solution,” Batch B08, Week 4, Confidential, 5 pages. The guide provides the assessment sequence, recorded outcomes, findings summary, and baseline remediation recommendations.
 
+Linkedin post: https://lnkd.in/p/dMzmJwPH
+
 END OF REPORT
