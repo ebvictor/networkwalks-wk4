@@ -174,7 +174,7 @@ P4 – Continuous	Ongoing	Conduct retesting, code review, monitoring, staff awar
 Insert your own screenshots in the five spaces below. Capture only the minimum evidence needed to demonstrate each finding. Before submission, blur or crop personal identifiers, phone numbers, email addresses, national ID numbers, patient names, medical details, live passwords, session cookies, and any other secrets. Do not include the raw SQL rows in screenshots.
 
 Evidence
-![Pentest Screenshot 1](https://raw.githubusercontent.com/ebvictor/networkwalks-wk4/main/Images%20./Screenshot_2026-11-30_%20pentest1.png)
+![Pentest Screenshot 1](https://github.com/ebvictor/networkwalks-wk4/blob/main/YOUR_EXACT_FOLDER/YOUR_EXACT_FILENAME.png?raw=true)
 
 ![Pentest Screenshot 2](https://raw.githubusercontent.com/ebvictor/networkwalks-wk4/main/Images%20./Screenshot_2026-11-30_pentest2.png)
 
