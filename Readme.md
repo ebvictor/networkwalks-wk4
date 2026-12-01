@@ -174,7 +174,24 @@ P4 – Continuous	Ongoing	Conduct retesting, code review, monitoring, staff awar
 Insert your own screenshots in the five spaces below. Capture only the minimum evidence needed to demonstrate each finding. Before submission, blur or crop personal identifiers, phone numbers, email addresses, national ID numbers, patient names, medical details, live passwords, session cookies, and any other secrets. Do not include the raw SQL rows in screenshots.
 
 Evidence
-![Pentest Screenshot 1](https://github.com/ebvictor/networkwalks-wk4/blob/main/YOUR_EXACT_FOLDER/YOUR_EXACT_FILENAME.png?raw=true)
+
+### Evidence 1: Path Discovery (`robots.txt`)
+![Pentest Screenshot 1](https://raw.githubusercontent.com/ebvictor/networkwalks-wk4/main/Images%20./Screenshot_2026-11-30_%20pentest1.png)
+
+### Evidence 2: Login Enumeration & SQL Injection Bypass
+![Pentest Screenshot 2](https://raw.githubusercontent.com/ebvictor/networkwalks-wk4/main/Images%20./Screenshot_2026-11-30_pentest2.png)
+
+### Evidence 3: Protected PDF Reports Access
+![Pentest Screenshot 3](https://raw.githubusercontent.com/ebvictor/networkwalks-wk4/main/Images%20./Screenshot_2026-11-30_pentest3.png)
+
+### Evidence 4: PDF Password Recovery & Metadata Inspection
+![Pentest Screenshot 4](https://raw.githubusercontent.com/ebvictor/networkwalks-wk4/main/Images%20./Screenshot_2026-11-30_pentest4.png)
+
+### Evidence 5: Directory Listing Exposure (`/old/`)
+![Pentest Screenshot 5](https://raw.githubusercontent.com/ebvictor/networkwalks-wk4/main/Images%20./Screenshot_2026-11-30_pentest5.png)
+
+### Evidence 6: Exposed SQL Database Backup
+![Pentest Screenshot 6](https://raw.githubusercontent.com/ebvictor/networkwalks-wk4/main/Images%20./Screenshot_2026-11-30_pentest6.png)
 
 ![Pentest Screenshot 2](https://raw.githubusercontent.com/ebvictor/networkwalks-wk4/main/Images%20./Screenshot_2026-11-30_pentest2.png)
 
