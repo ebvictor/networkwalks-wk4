@@ -173,40 +173,18 @@ P4 – Continuous	Ongoing	Conduct retesting, code review, monitoring, staff awar
 
 Insert your own screenshots in the five spaces below. Capture only the minimum evidence needed to demonstrate each finding. Before submission, blur or crop personal identifiers, phone numbers, email addresses, national ID numbers, patient names, medical details, live passwords, session cookies, and any other secrets. Do not include the raw SQL rows in screenshots.
 
-Evidence 1: Reconnaissance and login behaviour
-Screenshot to insert: A screenshot showing the relevant robots.txt path discovery and/or the two different login error responses.
-[ INSERT SCREENSHOT 1 HERE ]
+Evidence
+![Pentest Screenshot 1](https://raw.githubusercontent.com/ebvictor/networkwalks-wk4/main/Images%20./Screenshot_2026-11-30_%20pentest1.png)
 
-Evidence purpose: Supports the discovery of the patient portal and the username-enumeration finding. Avoid showing real passwords or unnecessary account details.
-Caption: Figure 1. Reconnaissance and login behaviour.
+![Pentest Screenshot 2](https://raw.githubusercontent.com/ebvictor/networkwalks-wk4/main/Images%20./Screenshot_2026-11-30_pentest2.png)
 
-Evidence 2: SQL injection validation and portal access
-Screenshot to insert: A screenshot of the database error evidence and the resulting portal page showing that the report area became accessible. Redact session identifiers and any sensitive report details.
-[ INSERT SCREENSHOT 2 HERE ]
+![Pentest Screenshot 3](https://raw.githubusercontent.com/ebvictor/networkwalks-wk4/main/Images%20./Screenshot_2026-11-30_pentest3.png)
 
-Evidence purpose: Demonstrates the authentication weakness and the resulting access-control impact. Keep the screenshot focused on the application response.
-Caption: Figure 2. SQL injection validation and portal access.
+![Pentest Screenshot 4](https://raw.githubusercontent.com/ebvictor/networkwalks-wk4/main/Images%20./Screenshot_2026-11-30_pentest4.png)
 
-Evidence 3: Three PDF reports collected
-Screenshot to insert: A screenshot of the authorised portal report listing or the downloaded file list showing patient_report_1.pdf, patient_report_2.pdf, and patient_report_3.pdf.
-[ INSERT SCREENSHOT 3 HERE ]
+![Pentest Screenshot 5](https://raw.githubusercontent.com/ebvictor/networkwalks-wk4/main/Images%20./Screenshot_2026-11-30_pentest5.png)
 
-Evidence purpose: Documents the three report files made available through the portal. Do not display report contents or patient-identifying information.
-Caption: Figure 3. Three PDF reports collected.
-
-Evidence 4: PDF hash assessment and password recovery
-Screenshot to insert: A screenshot of the hash-calculator/cracking results showing that the files were recoverable, with the actual recovered passwords masked.
-[ INSERT SCREENSHOT 4 HERE ]
-
-Evidence purpose: Supports the weak-PDF-password finding while avoiding disclosure of working passwords in the report.
-Caption: Figure 4. PDF hash assessment and password recovery.
-
-Evidence 5: Metadata clue and exposed SQL backup
-Screenshot to insert: A screenshot of the relevant PDF metadata clue and a separate view of the /old/ directory listing showing the backup filename. If one image cannot show both clearly, use a carefully composed evidence page with two cropped images.
-[ INSERT SCREENSHOT 5 HERE ]
-
-Evidence purpose: Connects the metadata disclosure to the exposed backup directory. Do not show or attach the SQL dump contents or any staff personal data.
-Caption: Figure 5. Metadata clue and exposed SQL backup.
+![Pentest Screenshot 6](https://raw.githubusercontent.com/ebvictor/networkwalks-wk4/main/Images%20./Screenshot_2026-11-30_pentest6.png)
 
 11. Limitations and Notes
 
