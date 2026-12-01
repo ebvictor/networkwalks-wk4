@@ -175,33 +175,7 @@ Insert your own screenshots in the five spaces below. Capture only the minimum e
 
 Evidence
 
-### Evidence 1: Path Discovery (`robots.txt`)
-![Pentest Screenshot 1](https://raw.githubusercontent.com/ebvictor/networkwalks-wk4/main/Images%20./Screenshot_2026-11-30_%20pentest1.png)
 
-### Evidence 2: Login Enumeration & SQL Injection Bypass
-![Pentest Screenshot 2](https://raw.githubusercontent.com/ebvictor/networkwalks-wk4/main/Images%20./Screenshot_2026-11-30_pentest2.png)
-
-### Evidence 3: Protected PDF Reports Access
-![Pentest Screenshot 3](https://raw.githubusercontent.com/ebvictor/networkwalks-wk4/main/Images%20./Screenshot_2026-11-30_pentest3.png)
-
-### Evidence 4: PDF Password Recovery & Metadata Inspection
-![Pentest Screenshot 4](https://raw.githubusercontent.com/ebvictor/networkwalks-wk4/main/Images%20./Screenshot_2026-11-30_pentest4.png)
-
-### Evidence 5: Directory Listing Exposure (`/old/`)
-![Pentest Screenshot 5](https://raw.githubusercontent.com/ebvictor/networkwalks-wk4/main/Images%20./Screenshot_2026-11-30_pentest5.png)
-
-### Evidence 6: Exposed SQL Database Backup
-![Pentest Screenshot 6](https://raw.githubusercontent.com/ebvictor/networkwalks-wk4/main/Images%20./Screenshot_2026-11-30_pentest6.png)
-
-![Pentest Screenshot 2](https://raw.githubusercontent.com/ebvictor/networkwalks-wk4/main/Images%20./Screenshot_2026-11-30_pentest2.png)
-
-![Pentest Screenshot 3](https://raw.githubusercontent.com/ebvictor/networkwalks-wk4/main/Images%20./Screenshot_2026-11-30_pentest3.png)
-
-![Pentest Screenshot 4](https://raw.githubusercontent.com/ebvictor/networkwalks-wk4/main/Images%20./Screenshot_2026-11-30_pentest4.png)
-
-![Pentest Screenshot 5](https://raw.githubusercontent.com/ebvictor/networkwalks-wk4/main/Images%20./Screenshot_2026-11-30_pentest5.png)
-
-![Pentest Screenshot 6](https://raw.githubusercontent.com/ebvictor/networkwalks-wk4/main/Images%20./Screenshot_2026-11-30_pentest6.png)
 
 11. Limitations and Notes
 
